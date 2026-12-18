@@ -81,11 +81,12 @@ Replace `<MODEL_OR_PATH>` with a model ID or the path to a trained adapter direc
 ## 📖 Citation
 
 ```bibtex
-@article{yeo2026hintsd,
-  title={HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents},
-  author={Yeo, Woongyeong and Choi, Yumin and Ki, Taekyung and Hwang, Sung Ju},
-  journal={arXiv preprint arXiv:2605.17873},
-  year={2026}
+@inproceedings{yeo2026hintsd,
+  title     = {HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents},
+  author    = {Yeo, Woongyeong and Choi, Yumin and Ki, Taekyung and Hwang, Sung Ju},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  month     = {October},
+  year      = {2026}
 }
 ```
 
